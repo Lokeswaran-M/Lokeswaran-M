@@ -63,30 +63,47 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/Lokeswaran-M/Lokeswaran-M/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
-<!-- <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Lokeswaran-M&theme=dark&show_icons=true&&hide=issues,contribs">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Lokeswaran-M&theme=transparent&show_icons=true&&hide=issues,contribs">
-    <img alt="Lokeswaran's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Lokeswaran-M&theme=transparent&show_icons=true&&hide=issues,contribs">
-  </picture>
-  &nbsp;&nbsp;&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokeswaran-M&layout=donut&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokeswaran-M&layout=donut&theme=transparent">
-    <img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokeswaran-M&layout=donut&theme=transparent">
-  </picture>
-</p>  -->
+<br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" 
-    srcset="https://github-readme-activity-graph.vercel.app/graph?username=Lokeswaran-M&bg_color=0d1117&color=00e5ff&line=00e5ff&point=00e5ff&area=true&area_color=0099ff&hide_border=true">
-  
-  <source media="(prefers-color-scheme: light)" 
-    srcset="https://github-readme-activity-graph.vercel.app/graph?username=Lokeswaran-M&color=00e5ff&line=00e5ff&point=00e5ff&area=true&area_color=0099ff">
-  
-  <img alt="Lokeswaran's GitHub activity graph" 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Lokeswaran-M&bg_color=0d1117&color=00e5ff&line=00e5ff&point=00e5ff&area=true&area_color=0099ff&hide_border=true">
-</picture>
+<!-- GITHUB ANALYTICS -->
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<div align="center">
+  <!-- STATS + TOP LANGUAGES -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Lokeswaran-M&theme=tokyonight&show_icons=true&hide=issues,contribs&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=00e5ff">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Lokeswaran-M&theme=transparent&show_icons=true&hide=issues,contribs&hide_border=true">
+    <img height="175" alt="Lokeswaran's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Lokeswaran-M&theme=tokyonight&show_icons=true&hide=issues,contribs&hide_border=true&bg_color=0d1117">
+  </picture>
+   
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokeswaran-M&layout=donut&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokeswaran-M&layout=donut&theme=transparent&hide_border=true">
+    <img height="175" alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lokeswaran-M&layout=donut&theme=tokyonight&hide_border=true&bg_color=0d1117">
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <!-- STREAK STATS -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Lokeswaran-M&theme=tokyonight&hide_border=true&background=0d1117&ring=00e5ff&fire=58a6ff&currStreakLabel=58a6ff">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Lokeswaran-M&theme=default&hide_border=true">
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Lokeswaran-M&theme=tokyonight&hide_border=true&background=0d1117" />
+  </picture>
+</div>
+
+<br />
+
+<!-- ACTIVITY GRAPH -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Lokeswaran-M&bg_color=0d1117&color=00e5ff&line=00e5ff&point=58a6ff&area=true&area_color=0099ff&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Lokeswaran-M&color=0d47a1&line=1f6feb&point=0d47a1&area=true&area_color=58a6ff&hide_border=true">
+  </picture>
+</div>
+<br />
 
 
 <div align="center">
